@@ -1,0 +1,304 @@
+{
+ "part": "dev",
+ "requests": 874,
+ "models": 35,
+ "picks": 30590,
+ "wrong_tool": 708,
+ "no_tool": 1601,
+ "pairs": 803,
+ "pairs_mixed_up": 63,
+ "wrong_by_model": {
+  "Salesforce_xLAM-2-3b-fc-r": 45,
+  "google_gemma-3-4b-it": 34,
+  "microsoft_phi-4": 34,
+  "meta-llama_Llama-3.1-8B-Instruct": 32,
+  "gpt-4.1-nano-2025-04-14-FC": 31,
+  "Qwen_Qwen3-4B-Instruct-2507-FC": 29,
+  "katanemo_Arch-Agent-3B": 27,
+  "google_gemma-3-12b-it": 26,
+  "MadeAgents_Hammer2.1-7b": 25,
+  "gpt-4.1-mini-2025-04-14-FC": 24,
+  "grok-4-0709-FC": 23,
+  "MadeAgents_Hammer2.1-3b": 22,
+  "command-r7b-12-2024-FC": 22,
+  "mistral-large-2411-FC": 22,
+  "gpt-4.1-2025-04-14-FC": 21,
+  "Salesforce_Llama-xLAM-2-8b-fc-r": 20,
+  "ibm-granite_granite-3.2-8b-instruct": 20,
+  "command-a-03-2025-FC": 19,
+  "gpt-5-mini-2025-08-07-FC": 18,
+  "claude-opus-4-5-20251101-FC": 16,
+  "gemini-3-pro-preview-FC": 16,
+  "glm-4.6-FC": 16,
+  "gpt-5.2-2025-12-11-FC": 16,
+  "meta-llama_Llama-4-Maverick-17B-128E-Instruct-FP8-FC": 16,
+  "mistral-medium-2505-FC": 16,
+  "meta-llama_Llama-3.3-70B-Instruct-FC": 15,
+  "Qwen_Qwen3-8B-FC": 14,
+  "Team-ACE_ToolACE-2-8B": 14,
+  "gemini-2.5-flash-lite-FC": 14,
+  "DeepSeek-V3.2-Exp-FC": 13,
+  "Qwen_Qwen3-32B-FC": 12,
+  "claude-sonnet-4-5-20250929-FC": 12,
+  "claude-haiku-4-5-20251001-FC": 11,
+  "kimi-k2-0905-preview-FC": 11,
+  "gemini-2.5-flash-FC": 2
+ },
+ "methods": {
+  "toolclash": {
+   "auc": 0.814,
+   "flagged": 214,
+   "mixed_up_pairs_found": 46,
+   "wrong_picks_inside": 600,
+   "wrong_picks_all": 708,
+   "rate_flagged": 0.02721,
+   "rate_rest": 0.00156
+  },
+  "name and description": {
+   "auc": 0.744,
+   "flagged": 214,
+   "mixed_up_pairs_found": 36,
+   "wrong_picks_inside": 317,
+   "wrong_picks_all": 708,
+   "rate_flagged": 0.0196,
+   "rate_rest": 0.0052
+  },
+  "description words": {
+   "auc": 0.719,
+   "flagged": 214,
+   "mixed_up_pairs_found": 33,
+   "wrong_picks_inside": 290,
+   "wrong_picks_all": 708,
+   "rate_flagged": 0.01712,
+   "rate_rest": 0.00561
+  },
+  "name words": {
+   "auc": 0.714,
+   "flagged": 214,
+   "mixed_up_pairs_found": 38,
+   "wrong_picks_inside": 553,
+   "wrong_picks_all": 708,
+   "rate_flagged": 0.02651,
+   "rate_rest": 0.0022
+  },
+  "parameter names": {
+   "auc": 0.764,
+   "flagged": 214,
+   "mixed_up_pairs_found": 44,
+   "wrong_picks_inside": 594,
+   "wrong_picks_all": 708,
+   "rate_flagged": 0.02537,
+   "rate_rest": 0.00168
+  }
+ },
+ "bands": [
+  {
+   "from": 0,
+   "to": 0.2,
+   "pairs": 399,
+   "chances": 49385,
+   "mixed": 38,
+   "rate": 0.00077
+  },
+  {
+   "from": 0.2,
+   "to": 0.4,
+   "pairs": 190,
+   "chances": 19985,
+   "mixed": 70,
+   "rate": 0.0035
+  },
+  {
+   "from": 0.4,
+   "to": 0.6,
+   "pairs": 108,
+   "chances": 11795,
+   "mixed": 325,
+   "rate": 0.02755
+  },
+  {
+   "from": 0.6,
+   "to": 1,
+   "pairs": 106,
+   "chances": 10255,
+   "mixed": 275,
+   "rate": 0.02682
+  }
+ ],
+ "auc_range": [
+  0.745,
+  0.876
+ ],
+ "auc_lead_range": {
+  "name and description": [
+   0.032,
+   0.104
+  ],
+  "description words": [
+   0.039,
+   0.149
+  ],
+  "name words": [
+   0.021,
+   0.2
+  ],
+  "parameter names": [
+   -0.033,
+   0.15
+  ]
+ },
+ "requests_words_miss": {
+  "requests": 139,
+  "ai_wrong": 0.05324
+ },
+ "requests_words_hit": {
+  "requests": 735,
+  "ai_wrong": 0.01745
+ },
+ "worst": [
+  {
+   "a": "inventory_management",
+   "b": "product_search",
+   "toolclash": 0.279,
+   "name and description": 0.292,
+   "description words": 0.158,
+   "name words": 0.0,
+   "parameter names": 0.0,
+   "chances": 35,
+   "mixed": 17,
+   "models": 17
+  },
+  {
+   "a": "initialize_question_answering_pipeline",
+   "b": "analyze_image_with_question.pipeline",
+   "toolclash": 0.346,
+   "name and description": 0.416,
+   "description words": 0.136,
+   "name words": 0.5,
+   "parameter names": 0.0,
+   "chances": 35,
+   "mixed": 13,
+   "models": 13
+  },
+  {
+   "a": "generate_image",
+   "b": "generate_human_image",
+   "toolclash": 0.706,
+   "name and description": 0.405,
+   "description words": 0.154,
+   "name words": 0.816,
+   "parameter names": 0.333,
+   "chances": 35,
+   "mixed": 12,
+   "models": 12
+  },
+  {
+   "a": "inventory_management",
+   "b": "get_product_details",
+   "toolclash": 0.554,
+   "name and description": 0.386,
+   "description words": 0.278,
+   "name words": 0.0,
+   "parameter names": 0.5,
+   "chances": 35,
+   "mixed": 9,
+   "models": 9
+  },
+  {
+   "a": "EventSettingsApi.get_custom_event_specification",
+   "b": "EventSettingsApi.get_event_specification_infos_by_ids",
+   "toolclash": 0.775,
+   "name and description": 0.834,
+   "description words": 0.5,
+   "name words": 0.843,
+   "parameter names": 0.167,
+   "chances": 35,
+   "mixed": 9,
+   "models": 9
+  },
+  {
+   "a": "Hotels_2_BookHouse",
+   "b": "Hotels_2_SearchHouse",
+   "toolclash": 0.413,
+   "name and description": 0.456,
+   "description words": 0.176,
+   "name words": 0.75,
+   "parameter names": 0.3,
+   "chances": 105,
+   "mixed": 25,
+   "models": 25
+  },
+  {
+   "a": "get_adriel_experiences_and_education",
+   "b": "get_adriel_detail_experience_and_education",
+   "toolclash": 0.403,
+   "name and description": 0.686,
+   "description words": 0.4,
+   "name words": 0.671,
+   "parameter names": 0.0,
+   "chances": 35,
+   "mixed": 7,
+   "models": 7
+  },
+  {
+   "a": "order_status_check",
+   "b": "get_product_details",
+   "toolclash": 0.273,
+   "name and description": 0.099,
+   "description words": 0.053,
+   "name words": 0.0,
+   "parameter names": 0.4,
+   "chances": 35,
+   "mixed": 7,
+   "models": 7
+  },
+  {
+   "a": "Movies_1_BuyMovieTickets",
+   "b": "Movies_1_GetTimesForMovie",
+   "toolclash": 0.741,
+   "name and description": 0.499,
+   "description words": 0.357,
+   "name words": 0.6,
+   "parameter names": 0.6,
+   "chances": 350,
+   "mixed": 68,
+   "models": 29
+  },
+  {
+   "a": "Music_3_PlayMedia",
+   "b": "Music_3_LookupMusic",
+   "toolclash": 0.419,
+   "name and description": 0.315,
+   "description words": 0.111,
+   "name words": 0.612,
+   "parameter names": 0.333,
+   "chances": 735,
+   "mixed": 132,
+   "models": 34
+  },
+  {
+   "a": "Trains_1_FindTrains",
+   "b": "Trains_1_GetTrainTickets",
+   "toolclash": 0.813,
+   "name and description": 0.54,
+   "description words": 0.227,
+   "name words": 0.772,
+   "parameter names": 0.556,
+   "chances": 140,
+   "mixed": 20,
+   "models": 18
+  },
+  {
+   "a": "inventory_management",
+   "b": "get_product_details",
+   "toolclash": 0.424,
+   "name and description": 0.318,
+   "description words": 0.2,
+   "name words": 0.0,
+   "parameter names": 0.4,
+   "chances": 35,
+   "mixed": 5,
+   "models": 5
+  }
+ ]
+}

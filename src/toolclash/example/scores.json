@@ -1,0 +1,40 @@
+{
+ "requests": 378,
+ "models": 35,
+ "picks": 13230,
+ "pairs": 644,
+ "bands": [
+  {
+   "from": 0,
+   "to": 0.2,
+   "pairs": 344,
+   "chances": 15610,
+   "mixed": 12,
+   "rate": 0.00077
+  },
+  {
+   "from": 0.2,
+   "to": 0.4,
+   "pairs": 113,
+   "chances": 4970,
+   "mixed": 43,
+   "rate": 0.00865
+  },
+  {
+   "from": 0.4,
+   "to": 0.6,
+   "pairs": 99,
+   "chances": 5705,
+   "mixed": 139,
+   "rate": 0.02436
+  },
+  {
+   "from": 0.6,
+   "to": 1,
+   "pairs": 88,
+   "chances": 4130,
+   "mixed": 152,
+   "rate": 0.0368
+  }
+ ]
+}

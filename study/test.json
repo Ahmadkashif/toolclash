@@ -1,0 +1,304 @@
+{
+ "part": "test",
+ "requests": 378,
+ "models": 35,
+ "picks": 13230,
+ "wrong_tool": 346,
+ "no_tool": 649,
+ "pairs": 644,
+ "pairs_mixed_up": 47,
+ "wrong_by_model": {
+  "google_gemma-3-4b-it": 23,
+  "gpt-4.1-nano-2025-04-14-FC": 22,
+  "google_gemma-3-12b-it": 16,
+  "meta-llama_Llama-3.1-8B-Instruct": 16,
+  "gpt-4.1-2025-04-14-FC": 14,
+  "Salesforce_Llama-xLAM-2-8b-fc-r": 13,
+  "microsoft_phi-4": 13,
+  "gpt-4.1-mini-2025-04-14-FC": 12,
+  "grok-4-0709-FC": 11,
+  "katanemo_Arch-Agent-3B": 11,
+  "Qwen_Qwen3-4B-Instruct-2507-FC": 10,
+  "Salesforce_xLAM-2-3b-fc-r": 10,
+  "Team-ACE_ToolACE-2-8B": 10,
+  "command-r7b-12-2024-FC": 10,
+  "DeepSeek-V3.2-Exp-FC": 9,
+  "MadeAgents_Hammer2.1-3b": 9,
+  "claude-sonnet-4-5-20250929-FC": 9,
+  "gpt-5.2-2025-12-11-FC": 9,
+  "Qwen_Qwen3-32B-FC": 8,
+  "claude-haiku-4-5-20251001-FC": 8,
+  "claude-opus-4-5-20251101-FC": 8,
+  "command-a-03-2025-FC": 8,
+  "gemini-2.5-flash-lite-FC": 8,
+  "glm-4.6-FC": 8,
+  "ibm-granite_granite-3.2-8b-instruct": 8,
+  "meta-llama_Llama-4-Maverick-17B-128E-Instruct-FP8-FC": 8,
+  "mistral-large-2411-FC": 8,
+  "gemini-3-pro-preview-FC": 7,
+  "gpt-5-mini-2025-08-07-FC": 7,
+  "MadeAgents_Hammer2.1-7b": 6,
+  "kimi-k2-0905-preview-FC": 6,
+  "meta-llama_Llama-3.3-70B-Instruct-FC": 6,
+  "mistral-medium-2505-FC": 6,
+  "gemini-2.5-flash-FC": 5,
+  "Qwen_Qwen3-8B-FC": 4
+ },
+ "methods": {
+  "toolclash": {
+   "auc": 0.827,
+   "flagged": 187,
+   "mixed_up_pairs_found": 38,
+   "wrong_picks_inside": 291,
+   "wrong_picks_all": 346,
+   "rate_flagged": 0.02959,
+   "rate_rest": 0.00267
+  },
+  "name and description": {
+   "auc": 0.801,
+   "flagged": 187,
+   "mixed_up_pairs_found": 35,
+   "wrong_picks_inside": 279,
+   "wrong_picks_all": 346,
+   "rate_flagged": 0.02827,
+   "rate_rest": 0.00326
+  },
+  "description words": {
+   "auc": 0.776,
+   "flagged": 187,
+   "mixed_up_pairs_found": 32,
+   "wrong_picks_inside": 253,
+   "wrong_picks_all": 346,
+   "rate_flagged": 0.02915,
+   "rate_rest": 0.00428
+  },
+  "name words": {
+   "auc": 0.692,
+   "flagged": 187,
+   "mixed_up_pairs_found": 28,
+   "wrong_picks_inside": 222,
+   "wrong_picks_all": 346,
+   "rate_flagged": 0.02315,
+   "rate_rest": 0.00595
+  },
+  "parameter names": {
+   "auc": 0.748,
+   "flagged": 187,
+   "mixed_up_pairs_found": 33,
+   "wrong_picks_inside": 239,
+   "wrong_picks_all": 346,
+   "rate_flagged": 0.02647,
+   "rate_rest": 0.005
+  }
+ },
+ "bands": [
+  {
+   "from": 0,
+   "to": 0.2,
+   "pairs": 344,
+   "chances": 15610,
+   "mixed": 12,
+   "rate": 0.00077
+  },
+  {
+   "from": 0.2,
+   "to": 0.4,
+   "pairs": 113,
+   "chances": 4970,
+   "mixed": 43,
+   "rate": 0.00865
+  },
+  {
+   "from": 0.4,
+   "to": 0.6,
+   "pairs": 99,
+   "chances": 5705,
+   "mixed": 139,
+   "rate": 0.02436
+  },
+  {
+   "from": 0.6,
+   "to": 1,
+   "pairs": 88,
+   "chances": 4130,
+   "mixed": 152,
+   "rate": 0.0368
+  }
+ ],
+ "auc_range": [
+  0.767,
+  0.888
+ ],
+ "auc_lead_range": {
+  "name and description": [
+   -0.006,
+   0.072
+  ],
+  "description words": [
+   0.01,
+   0.109
+  ],
+  "name words": [
+   0.043,
+   0.235
+  ],
+  "parameter names": [
+   0.012,
+   0.168
+  ]
+ },
+ "requests_words_miss": {
+  "requests": 45,
+  "ai_wrong": 0.13714
+ },
+ "requests_words_hit": {
+  "requests": 333,
+  "ai_wrong": 0.01115
+ },
+ "worst": [
+  {
+   "a": "get_sensor_readings_history_by_interval",
+   "b": "get_sensor_readings_history",
+   "toolclash": 0.809,
+   "name and description": 0.585,
+   "description words": 0.273,
+   "name words": 0.894,
+   "parameter names": 0.875,
+   "chances": 105,
+   "mixed": 48,
+   "models": 32
+  },
+  {
+   "a": "CustomDashboardsApi.get_custom_dashboard",
+   "b": "CustomDashboardsApi.get_custom_dashboards",
+   "toolclash": 0.713,
+   "name and description": 0.786,
+   "description words": 0.154,
+   "name words": 1.0,
+   "parameter names": 0.0,
+   "chances": 35,
+   "mixed": 15,
+   "models": 15
+  },
+  {
+   "a": "finish",
+   "b": "search_advice",
+   "toolclash": 0.62,
+   "name and description": 0.645,
+   "description words": 0.263,
+   "name words": 0.0,
+   "parameter names": 0.5,
+   "chances": 35,
+   "mixed": 11,
+   "models": 11
+  },
+  {
+   "a": "database.modify_columns",
+   "b": "database.create_backup",
+   "toolclash": 0.28,
+   "name and description": 0.385,
+   "description words": 0.2,
+   "name words": 0.333,
+   "parameter names": 0.25,
+   "chances": 35,
+   "mixed": 10,
+   "models": 10
+  },
+  {
+   "a": "multiply",
+   "b": "add",
+   "toolclash": 0.449,
+   "name and description": 0.507,
+   "description words": 0.429,
+   "name words": 0.0,
+   "parameter names": 1.0,
+   "chances": 35,
+   "mixed": 10,
+   "models": 10
+  },
+  {
+   "a": "game_missions.list",
+   "b": "game_rewards.get",
+   "toolclash": 0.607,
+   "name and description": 0.327,
+   "description words": 0.154,
+   "name words": 0.333,
+   "parameter names": 0.25,
+   "chances": 35,
+   "mixed": 9,
+   "models": 9
+  },
+  {
+   "a": "random_forest_regression",
+   "b": "linear_regression",
+   "toolclash": 0.783,
+   "name and description": 0.63,
+   "description words": 0.7,
+   "name words": 0.408,
+   "parameter names": 0.714,
+   "chances": 35,
+   "mixed": 9,
+   "models": 9
+  },
+  {
+   "a": "add",
+   "b": "multiply",
+   "toolclash": 0.376,
+   "name and description": 0.316,
+   "description words": 0.286,
+   "name words": 0.0,
+   "parameter names": 1.0,
+   "chances": 35,
+   "mixed": 9,
+   "models": 9
+  },
+  {
+   "a": "get_translation_baidu",
+   "b": "finish",
+   "toolclash": 0.323,
+   "name and description": 0.0,
+   "description words": 0.0,
+   "name words": 0.0,
+   "parameter names": 0.0,
+   "chances": 35,
+   "mixed": 8,
+   "models": 8
+  },
+  {
+   "a": "GET_PARCEL_STATE",
+   "b": "handover_to_agent",
+   "toolclash": 0.125,
+   "name and description": 0.0,
+   "description words": 0.0,
+   "name words": 0.0,
+   "parameter names": 0.111,
+   "chances": 35,
+   "mixed": 8,
+   "models": 8
+  },
+  {
+   "a": "game_missions.list",
+   "b": "game_rewards.get",
+   "toolclash": 0.434,
+   "name and description": 0.223,
+   "description words": 0.125,
+   "name words": 0.333,
+   "parameter names": 0.143,
+   "chances": 35,
+   "mixed": 7,
+   "models": 7
+  },
+  {
+   "a": "version_api.VersionApi.get_version",
+   "b": "health_api.HealthApi.get_version",
+   "toolclash": 0.714,
+   "name and description": 0.718,
+   "description words": 0.429,
+   "name words": 0.676,
+   "parameter names": 0,
+   "chances": 35,
+   "mixed": 7,
+   "models": 7
+  }
+ ]
+}
